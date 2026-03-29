@@ -711,9 +711,9 @@ meta: { requiresAuth: true, roles: ['teacher', 'admin'] }
 
 ## 👨‍💻 作者
 
-- **Your Name** - [GitHub](https://github.com/yourusername)
+- **许盛开** - [GitHub](https://github.com/xvshk)
 
-如有问题或建议，欢迎通过 [GitHub Issues](https://github.com/yourusername/ai-learning-website/issues) 联系我们。
+如有问题或建议，欢迎通过 [GitHub Issues](https://github.com/xvshk/ai-learning-website/issues) 联系我们。
 
 ***
 
