@@ -1,10 +1,5 @@
 # AI学习网站
 
-[!\[Python\](https://img.shields.io/badge/Python-3.12+-blue.svg null)](https://www.python.org/)
-[!\[Flask\](https://img.shields.io/badge/Flask-3.0.3-green.svg null)](https://flask.palletsprojects.com/)
-[!\[Vue.js\](https://img.shields.io/badge/Vue.js-3.5.12-brightgreen.svg null)](https://vuejs.org/)
-[!\[License\](https://img.shields.io/badge/License-MIT-yellow.svg null)](LICENSE)
-
 一个基于 **Flask + Vue3** 的全栈AI学习平台，帮助用户学习人工智能核心概念和术语。
 
 [English](README_EN.md) | 简体中文
