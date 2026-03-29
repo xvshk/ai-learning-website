@@ -1,10 +1,5 @@
 # AI Learning Website
 
-[![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-3.0.3-green.svg)](https://flask.palletsprojects.com/)
-[![Vue.js](https://img.shields.io/badge/Vue.js-3.5.12-brightgreen.svg)](https://vuejs.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
 A full-stack AI learning platform based on **Flask + Vue3**, helping users learn core AI concepts and terminology.
 
 [简体中文](README.md) | English
